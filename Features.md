@@ -46,5 +46,5 @@ var tpl = smarty.Template('template').compile($('#template').html()).exec({
 });
 ```
 
-* Smartyjs will not crash if no template exists
+* Smartyjs will not crash if a variable is not exist
 * Error messages with a line number and position in a template file
