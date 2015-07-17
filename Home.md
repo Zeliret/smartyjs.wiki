@@ -1,0 +1,1 @@
+Simple port of php lib Smarty 2 to js world. Done a couple of years ago but now is open for all.
