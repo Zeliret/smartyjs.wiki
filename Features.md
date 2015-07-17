@@ -1,4 +1,4 @@
-Smarty v2 syntax
+* Smarty v2 syntax
 
 ```smarty
 {foreach from=$groups item=value key=key}
@@ -6,13 +6,13 @@ Smarty v2 syntax
 {/foreach}
 ```
 
-Template includes
+* Template includes
 
 ```smarty
 {include file="a" testvar="ROFL"}
 ```
 
-Asynchronous template loading
+* Asynchronous template loading
 
 **a.js**
 ```javascript
@@ -46,5 +46,5 @@ var tpl = smarty.Template('template').compile($('#template').html()).exec({
 });
 ```
 
-Smartyjs will not crash if no template exists
-Error messages with a line number and position in a template file
+* Smartyjs will not crash if no template exists
+* Error messages with a line number and position in a template file
